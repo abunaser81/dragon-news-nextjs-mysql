@@ -39,3 +39,9 @@ database/schema.sql MySQL schema and seed data
 
 ## Free deployment
 Deploy on Vercel Hobby (free) from this private GitHub repository and add the environment variables above.
+
+## Live
+- Website: https://dragon-news-nextjs-mysql.vercel.app
+- Admin: https://dragon-news-nextjs-mysql.vercel.app/admin
+- API health: https://dragon-news-nextjs-mysql.vercel.app/api/health
+- Portfolio: https://ab-naser.vercel.app
