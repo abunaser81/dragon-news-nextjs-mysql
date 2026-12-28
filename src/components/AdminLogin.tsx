@@ -1,0 +1,3 @@
+'use client';
+import {useState} from 'react';
+export default function AdminLogin(){const [password,setPassword]=useState('');const [error,setError]=useState('');const submit=async(e:any)=>{e.preventDefault();const r=await fetch('/api/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password})});if(r.ok)location.reload();else setError('Wrong admin password');};return <form className="login" onSubmit={submit}><h1>🐉 Admin Login</h1><p>Sign in to manage Dragon News.</p><input type="password" required placeholder="Admin password" value={password} onChange={e=>setPassword(e.target.value)}/>{error&&<p className="error">{error}</p>}<button className="btn">Login to Dashboard</button></form>;}
