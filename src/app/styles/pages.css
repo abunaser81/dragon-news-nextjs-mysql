@@ -1,0 +1,14 @@
+.admin{max-width:1200px;margin:30px auto;padding:0 20px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:#fff;padding:22px;border-radius:16px}
+.stat b{font-size:34px;display:block}
+.adminGrid{display:grid;grid-template-columns:1fr 1.2fr;gap:22px;margin-top:22px}
+.panel{background:#fff;padding:24px;border-radius:16px}
+.adminForm{display:grid;gap:12px}
+.adminForm textarea{min-height:130px}
+.row{display:flex;gap:10px;align-items:center}
+.tableRow{display:grid;grid-template-columns:1fr auto auto;gap:10px;padding:13px 0;border-bottom:1px solid #eee}
+.smallBtn{padding:7px 11px;border-radius:7px;border:0;cursor:pointer;background:#111827;color:#fff}
+.danger{background:#d92323}
+.login{max-width:430px;margin:60px auto;background:#fff;padding:32px;border-radius:18px;display:grid;gap:14px}
+.error{color:#d92323}

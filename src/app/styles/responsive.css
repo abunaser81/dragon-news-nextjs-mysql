@@ -1,0 +1,5 @@
+@media(max-width:800px){.hero,.grid,.adminGrid,.footerGrid,.stats{grid-template-columns:1fr}.logo{font-size:38px}.heroText h1,.article h1{font-size:30px}.topbar{font-size:12px}}
+.heroMain{height:460px}
+.heroMain img{position:absolute;inset:0;height:100%}
+.heroText{z-index:2}
+@media(max-width:800px){.heroMain{height:380px}}
