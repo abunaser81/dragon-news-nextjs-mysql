@@ -28,7 +28,7 @@ export default function Footer() {
           </div>
         </div>
         <div>
-          <h3>COMPANY</h3>
+          <h3>Quick Links</h3>
           <ul className="yf-links">
             <li><Link href="/">Home</Link></li>
             <li><Link href="/admin">Admin</Link></li>
